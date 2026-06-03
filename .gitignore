@@ -1,0 +1,35 @@
+# Local vault state
+.trash/
+*.sync-conflict-*
+*.tmp
+*.log
+
+# Obsidian workspace/session state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/app.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/*/manifest.json
+
+# Private or bulky source material
+LLM Wiki/raw/
+LLM Wiki/data/credentials/
+LLM Wiki/data/recovery/
+LLM Wiki/data/automation/*checkpoint*.json
+LLM Wiki/data/organization/metadata-normalization-*.csv
+
+# Generated audit/runtime reports
+LLM Wiki/data/audit/wiki-lint-*.md
+
+# Archives and exports
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
